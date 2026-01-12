@@ -1,0 +1,15 @@
+{
+  "targets": [
+    "minecraft:birch_forest",
+    "minecraft:old_growth_birch_forest"
+  ],
+  "sky_color": 11389935,
+  "fog_color": 11979231,
+  "water_color": 1406399,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#ADCBEF",
+    "minecraft:visual/cloud_color": "#D9E2ECF9",
+    "minecraft:visual/fog_color": "#B6C9DF",
+    "minecraft:visual/water_fog_color": "#659FCF"
+  }
+}

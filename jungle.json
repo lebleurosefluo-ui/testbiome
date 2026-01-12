@@ -1,0 +1,12 @@
+{
+  "targets": ["minecraft:bamboo_jungle", "minecraft:jungle"],
+  "sky_color": 4171909,
+  "fog_color": 11333556,
+  "water_color": 2202039,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#3FA885",
+    "minecraft:visual/cloud_color": "#D9BBE0D4",
+    "minecraft:visual/fog_color": "#ACEFB4",
+    "minecraft:visual/water_fog_color": "#66C4B5"
+  }
+}

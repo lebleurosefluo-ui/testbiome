@@ -1,0 +1,15 @@
+{
+  "targets": [
+    "minecraft:frozen_ocean",
+    "minecraft:deep_frozen_ocean"
+  ],
+  "sky_color": 6784740,
+  "fog_color": 5608663,
+  "water_color": 4025818,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#6786E4",
+    "minecraft:visual/cloud_color": "#D9C9D4F5",
+    "minecraft:visual/fog_color": "#5594D7",
+    "minecraft:visual/water_fog_color": "#4980D8"
+  }
+}

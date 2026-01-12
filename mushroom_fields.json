@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:mushroom_fields"
+  ],
+  "sky_color": 12362731,
+  "fog_color": 11113351,
+  "water_color": 9079445,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#BCA3EB",
+    "minecraft:visual/cloud_color": "#D9E7DEF8",
+    "minecraft:visual/fog_color": "#A99387",
+    "minecraft:visual/water_fog_color": "#998E8E"
+  }
+}

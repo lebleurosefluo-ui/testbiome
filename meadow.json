@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:meadow"
+  ],
+  "sky_color": 2208190,
+  "fog_color": 10346485,
+  "water_color": 2923711,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#21B1BE",
+    "minecraft:visual/cloud_color": "#D9B1E3E8",
+    "minecraft:visual/fog_color": "#9DDFF5",
+    "minecraft:visual/water_fog_color": "#64BDDA"
+  }
+}

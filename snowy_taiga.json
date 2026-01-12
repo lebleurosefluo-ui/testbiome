@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:snowy_taiga"
+  ],
+  "sky_color": 7258588,
+  "fog_color": 11330013,
+  "water_color": 2987234,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#6EC1DC",
+    "minecraft:visual/cloud_color": "#D9CCE9F2",
+    "minecraft:visual/fog_color": "#ACE1DD",
+    "minecraft:visual/water_fog_color": "#6CBADF"
+  }
+}

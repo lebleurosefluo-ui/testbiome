@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:dark_forest"
+  ],
+  "sky_color": 6345435,
+  "fog_color": 10809029,
+  "water_color": 4616133,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#60D2DB",
+    "minecraft:visual/cloud_color": "#D9C7EFF2",
+    "minecraft:visual/fog_color": "#A4EEC5",
+    "minecraft:visual/water_fog_color": "#75AEC5"
+  }
+}

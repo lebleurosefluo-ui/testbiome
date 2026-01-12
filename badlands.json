@@ -1,0 +1,15 @@
+{
+  "targets": [
+    "minecraft:badlands",
+    "minecraft:eroded_badlands"
+  ],
+  "sky_color": 8117708,
+  "fog_color": 15519401,
+  "water_color": 5340029,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#7BDDCC",
+    "minecraft:visual/cloud_color": "#D9D0F3ED",
+    "minecraft:visual/fog_color": "#ECCEA9",
+    "minecraft:visual/water_fog_color": "#9EA493"
+  }
+}

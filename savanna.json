@@ -1,0 +1,17 @@
+{
+  "targets": [
+    "minecraft:wooded_badlands",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:windswept_savanna"
+  ],
+  "sky_color": 7391667,
+  "fog_color": 15062177,
+  "water_color": 3049886,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#70C9B3",
+    "minecraft:visual/cloud_color": "#D9CCECE4",
+    "minecraft:visual/fog_color": "#E5D4A1",
+    "minecraft:visual/water_fog_color": "#89AE9F"
+  }
+}

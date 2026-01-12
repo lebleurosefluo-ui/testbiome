@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:beach"
+  ],
+  "sky_color": 5159664,
+  "fog_color": 8637162,
+  "water_color": 1730221,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#4EBAF0",
+    "minecraft:visual/cloud_color": "#D9C1E6F9",
+    "minecraft:visual/fog_color": "#83CAEA",
+    "minecraft:visual/water_fog_color": "#4E98CB"
+  }
+}

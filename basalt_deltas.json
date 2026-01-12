@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "minecraft:basalt_deltas"
+  ],
+  "fog_color": 3289916,
+  "attributes_modifiers": {
+    "minecraft:visual/fog_color": "#32333C"
+  }
+}

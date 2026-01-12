@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:desert"
+  ],
+  "sky_color": 8117708,
+  "fog_color": 15195041,
+  "water_color": 3841169,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#7BDDCC",
+    "minecraft:visual/cloud_color": "#D9D0F3ED",
+    "minecraft:visual/fog_color": "#E7DBA1",
+    "minecraft:visual/water_fog_color": "#90BB99"
+  }
+}

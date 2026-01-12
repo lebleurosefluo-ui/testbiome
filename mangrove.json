@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:mangrove_swamp"
+  ],
+  "sky_color": 4901060,
+  "fog_color": 8176802,
+  "water_color": 4093287,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#4AC8C4",
+    "minecraft:visual/cloud_color": "#D9BFEBEA",
+    "minecraft:visual/fog_color": "#7CC4A2",
+    "minecraft:visual/water_fog_color": "#5D9C84"
+  }
+}

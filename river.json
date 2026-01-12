@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:river"
+  ],
+  "sky_color": 5154800,
+  "fog_color": 9092073,
+  "water_color": 1145822,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#4EA7F0",
+    "minecraft:visual/cloud_color": "#D9C1E0F9",
+    "minecraft:visual/fog_color": "#8ABBE9",
+    "minecraft:visual/water_fog_color": "#4D9BE3"
+  }
+}

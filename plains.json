@@ -1,0 +1,12 @@
+{
+  "targets": ["minecraft:plains", "minecraft:sunflower_plains"],
+  "sky_color": 6926321,
+  "fog_color": 10469107,
+  "water_color": 5352679,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#69AFF1",
+    "minecraft:visual/cloud_color": "#D9CAE3FA",
+    "minecraft:visual/fog_color": "#9FBEF3",
+    "minecraft:visual/water_fog_color": "#78B5ED"
+  }
+}

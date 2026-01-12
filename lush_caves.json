@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:lush_caves"
+  ],
+  "sky_color": 7071672,
+  "fog_color": 1305497,
+  "water_color": 6347218,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#6BE7B8",
+    "minecraft:visual/cloud_color": "#D9CBF6E6",
+    "minecraft:visual/fog_color": "#13EB99",
+    "minecraft:visual/water_fog_color": "#39E2B5"
+  }
+}

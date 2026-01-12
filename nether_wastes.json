@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "minecraft:nether_wastes"
+  ],
+  "fog_color": 15244161,
+  "attributes_modifiers": {
+    "minecraft:visual/fog_color": "#E89B81"
+  }
+}

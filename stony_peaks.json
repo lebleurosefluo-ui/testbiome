@@ -1,0 +1,15 @@
+{
+  "targets": [
+    "minecraft:stony_peaks",
+    "minecraft:stony_shore"
+  ],
+  "sky_color": 8229364,
+  "fog_color": 10270183,
+  "water_color": 2326491,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#7D91F4",
+    "minecraft:visual/cloud_color": "#D9D1D8FB",
+    "minecraft:visual/fog_color": "#9CB5E7",
+    "minecraft:visual/water_fog_color": "#5F9AE1"
+  }
+}

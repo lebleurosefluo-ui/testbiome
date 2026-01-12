@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:snowy_plains"
+  ],
+  "sky_color": 6793434,
+  "fog_color": 9547496,
+  "water_color": 2987234,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#67A8DA",
+    "minecraft:visual/cloud_color": "#D9C9E0F2",
+    "minecraft:visual/fog_color": "#91AEE8",
+    "minecraft:visual/water_fog_color": "#5FA1E5"
+  }
+}

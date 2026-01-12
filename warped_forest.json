@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "minecraft:warped_forest"
+  ],
+  "fog_color": 4440219,
+  "attributes_modifiers": {
+    "minecraft:visual/fog_color": "#43C09B"
+  }
+}

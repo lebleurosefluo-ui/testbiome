@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:pale_garden"
+  ],
+  "sky_color": 13290174,
+  "fog_color": 8356986,
+  "water_color": 11917282,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#CACABE",
+    "minecraft:visual/cloud_color": "#D9ECECE8",
+    "minecraft:visual/fog_color": "#7F847A",
+    "minecraft:visual/water_fog_color": "#9AADAE"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "minecraft:crimson_forest"
+  ],
+  "fog_color": 15039062,
+  "attributes_modifiers": {
+    "minecraft:visual/fog_color": "#E57A56"
+  }
+}

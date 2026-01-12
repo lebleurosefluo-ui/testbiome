@@ -1,0 +1,15 @@
+{
+  "targets": [
+    "minecraft:ocean",
+    "minecraft:deep_ocean"
+  ],
+  "sky_color": 4888548,
+  "fog_color": 4755919,
+  "water_color": 3828440,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#4A97E4",
+    "minecraft:visual/cloud_color": "#D9BFDAF5",
+    "minecraft:visual/fog_color": "#4891CF",
+    "minecraft:visual/water_fog_color": "#417DD3"
+  }
+}

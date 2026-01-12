@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:cherry_grove"
+  ],
+  "sky_color": 13872888,
+  "fog_color": 16505339,
+  "water_color": 6796516,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#D3AEF8",
+    "minecraft:visual/cloud_color": "#D9EFE2FC",
+    "minecraft:visual/fog_color": "#FBD9FB",
+    "minecraft:visual/water_fog_color": "#B1C6EF"
+  }
+}

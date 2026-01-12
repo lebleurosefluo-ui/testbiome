@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "minecraft:swamp"
+  ],
+  "sky_color": 8701845,
+  "fog_color": 10933181,
+  "water_color": 4808532,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#84C795",
+    "minecraft:visual/cloud_color": "#D9D3EBD9",
+    "minecraft:visual/fog_color": "#A6D3BD",
+    "minecraft:visual/water_fog_color": "#779988"
+  }
+}

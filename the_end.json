@@ -1,0 +1,18 @@
+{
+  "targets": [
+    "minecraft:the_end",
+    "minecraft:end_barrens",
+    "minecraft:end_highlands",
+    "minecraft:end_midlands",
+    "minecraft:small_end_islands"
+  ],
+  "sky_color": 14517210,
+  "fog_color": 14517210,
+  "water_color": 6641560,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#DD83DA",
+    "minecraft:visual/cloud_color": "#D9F3D3F2",
+    "minecraft:visual/fog_color": "#DD83DA",
+    "minecraft:visual/water_fog_color": "#A16DB9"
+  }
+}

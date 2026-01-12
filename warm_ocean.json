@@ -1,0 +1,16 @@
+{
+  "targets": [
+    "minecraft:warm_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:deep_lukewarm_ocean"
+  ],
+  "sky_color": 8637118,
+  "fog_color": 7452623,
+  "water_color": 1872075,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#83CABE",
+    "minecraft:visual/cloud_color": "#D9D3ECE8",
+    "minecraft:visual/fog_color": "#71B7CF",
+    "minecraft:visual/water_fog_color": "#46A3CD"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "targets": [
+    "minecraft:flower_forest",
+    "minecraft:forest"
+  ],
+  "sky_color": 7917548,
+  "fog_color": 10346485,
+  "water_color": 1857179,
+  "attributes_modifiers": {
+    "minecraft:visual/sky_color": "#78CFEC",
+    "minecraft:visual/cloud_color": "#D9CFEEF8",
+    "minecraft:visual/fog_color": "#9DDFF5",
+    "minecraft:visual/water_fog_color": "#5C9AC8"
+  }
+}
